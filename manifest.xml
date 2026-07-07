@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Клонируем Дерево Устройства (Device Tree) -->
+  <project path="device/xiaomi/onyx" name="crdroidandroid/android_device_xiaomi_onyx" remote="github" revision="15.0" />
+
+  <!-- Клонируем Вендорские драйверы (Vendor) -->
+  <project path="vendor/xiaomi/onyx" name="TheMuppets/proprietary_vendor_xiaomi_onyx" remote="github" revision="lineage-22.0" />
+
+  <!-- Клонируем Исходники Ядра (Kernel) -->
+  <project path="kernel/xiaomi/onyx" name="crdroidandroid/android_kernel_xiaomi_onyx" remote="github" revision="15.0" />
+</manifest>
